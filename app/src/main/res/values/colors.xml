@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="green_dark">#005C4B</color>
+
+    <color name="toolbar">#202C33</color>
+
+    <color name="chat_bg">#0B141A</color>
+
+    <color name="received">#202C33</color>
+
+    <color name="text_white">#FFFFFF</color>
+
+    <color name="hint">#8696A0</color>
+
+    <color name="input_bg">#202C33</color>
+
+    <color name="divider">#2A3942</color>
+
+</resources>

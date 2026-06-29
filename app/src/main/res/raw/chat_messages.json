@@ -1,0 +1,94 @@
+[
+  {
+    "type": "DATE",
+    "text": "Yesterday"
+  },
+  {
+    "type": "RECEIVED",
+    "text": "Assalamu Alaikum bhai 🙏",
+    "timestamp": "9:10 AM",
+    "isDelivered": false,
+    "isSeen": false
+  },
+  {
+    "type": "SENT",
+    "text": "Wa alaikum assalam! Kemon acho?",
+    "timestamp": "9:12 AM",
+    "isDelivered": true,
+    "isSeen": false
+  },
+  {
+    "type": "RECEIVED",
+    "text": "Alhamdulillah valo. Tumi?",
+    "timestamp": "9:13 AM",
+    "isDelivered": false,
+    "isSeen": false
+  },
+  {
+    "type": "SENT",
+    "text": "Ami o valo 😄 Ki khabar?",
+    "timestamp": "9:15 AM",
+    "isDelivered": true,
+    "isSeen": true
+  },
+  {
+    "type": "RECEIVED",
+    "text": "Kal ki office ashbe?",
+    "timestamp": "9:20 AM",
+    "isDelivered": false,
+    "isSeen": false
+  },
+  {
+    "type": "SENT",
+    "text": "Ha, ashbo inshallah 🏢",
+    "timestamp": "9:22 AM",
+    "isDelivered": true,
+    "isSeen": true
+  },
+  {
+    "type": "DATE",
+    "text": "Today"
+  },
+  {
+    "type": "RECEIVED",
+    "text": "Hello 👋",
+    "timestamp": "10:30 AM",
+    "isDelivered": false,
+    "isSeen": false
+  },
+  {
+    "type": "SENT",
+    "text": "Hi!",
+    "timestamp": "10:31 AM",
+    "isDelivered": true,
+    "isSeen": false
+  },
+  {
+    "type": "RECEIVED",
+    "text": "How are you?",
+    "timestamp": "10:31 AM",
+    "isDelivered": false,
+    "isSeen": false
+  },
+  {
+    "type": "SENT",
+    "text": "I'm doing great 😄",
+    "timestamp": "10:32 AM",
+    "isDelivered": true,
+    "isSeen": true
+  },
+  {
+    "type": "RECEIVED",
+    "text": "This UI looks almost like WhatsApp 😮",
+    "timestamp": "10:33 AM",
+    "isDelivered": false,
+    "isSeen": false
+  },
+  {
+    "type": "SENT",
+    "text": "Exactly 😎",
+    "timestamp": "10:34 AM",
+    "isDelivered": true,
+    "isSeen": true
+  }
+]

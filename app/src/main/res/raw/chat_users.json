@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Rafiqul Islam",
+    "lastMessage": "Vai kemon acho? Kothay acho ekhon? 😄",
+    "timestamp": "12:45 PM",
+    "unreadCount": 3,
+    "isOnline": true,
+    "isMuted": false,
+    "messageStatus": "NONE",
+    "avatarColorIndex": 0,
+    "isGroup": false
+  },
+  {
+    "name": "Swosti Dev Team 🚀",
+    "lastMessage": "New build deployed to staging ✅",
+    "timestamp": "12:30 PM",
+    "unreadCount": 0,
+    "isOnline": false,
+    "isMuted": false,
+    "messageStatus": "READ",
+    "avatarColorIndex": 1,
+    "isGroup": true
+  },
+  {
+    "name": "Nusrat Jahan",
+    "lastMessage": "Kal meeting ta ki confirm? Please janao",
+    "timestamp": "11:58 AM",
+    "unreadCount": 1,
+    "isOnline": true,
+    "isMuted": false,
+    "messageStatus": "NONE",
+    "avatarColorIndex": 2,
+    "isGroup": false
+  },
+  {
+    "name": "Mostak Ahmed",
+    "lastMessage": "Bhai, Spring Boot er issue ta fix hoise?",
+    "timestamp": "11:30 AM",
+    "unreadCount": 0,
+    "isOnline": false,
+    "isMuted": false,
+    "messageStatus": "DELIVERED",
+    "avatarColorIndex": 3,
+    "isGroup": false
+  },
+  {
+    "name": "Uttara Foundation 📋",
+    "lastMessage": "Monthly report submission deadline is tomorrow",
+    "timestamp": "10:15 AM",
+    "unreadCount": 2,
+    "isOnline": false,
+    "isMuted": true,
+    "messageStatus": "NONE",
+    "avatarColorIndex": 4,
+    "isGroup": true
+  },
+  {
+    "name": "Tahmid Hassan",
+    "lastMessage": "Ok bhai, got it. Thanks a lot! ✅",
+    "timestamp": "Yesterday",
+    "unreadCount": 0,
+    "isOnline": false,
+    "isMuted": false,
+    "messageStatus": "READ",
+    "avatarColorIndex": 5,
+    "isGroup": false
+  },
+  {
+    "name": "Android Devs BD 🇧🇩",
+    "lastMessage": "Has anyone tried the new Jetpack Compose BOM?",
+    "timestamp": "Yesterday",
+    "unreadCount": 5,
+    "isOnline": false,
+    "isMuted": false,
+    "messageStatus": "NONE",
+    "avatarColorIndex": 6,
+    "isGroup": true
+  }
+]
